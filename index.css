@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply bg-ink text-mist font-sans leading-relaxed}
+:focus-visible{outline:2px solid #1d4ed8;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{background:#2a1458;color:#ddd5f7}
+.hero h1,.hero p.text-head{color:#fff}
+.hero p.text-iris{color:#ff9e80}
+.hero a{color:#fff;border-color:#7b66b8}
+.hero a[href="#projects"]{background:#ff9e80!important;border-color:#ff9e80!important;color:#21123f}
+.hero :focus-visible{outline-color:#ff9e80}
+#contact h2{color:#6d28d9}
