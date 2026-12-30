@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.tsx'],theme:{extend:{colors:{ink:'#f6f3ff',panel:'#ebe5ff',line:'#d8cff5',mist:'#474065',iris:'#6d28d9',head:'#21123f'},fontFamily:{display:['Fraunces','Georgia','serif'],sans:['Manrope','system-ui','sans-serif']}}}}
